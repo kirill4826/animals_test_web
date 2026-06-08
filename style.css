@@ -1,0 +1,64 @@
+html, body{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+.hero{
+    background: #7c109a;
+    color: #fff;
+    padding: 50px 30px;
+    text-align: center;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.hero:before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 10px;
+    background: linear-gradient(to left, #7c109a, green);   
+}
+.hero:after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 10px;
+    background: linear-gradient(to right, #7c109a, green);   
+}
+
+.hero h1 {
+    font-family: normal;
+    font-size: 6rem;
+    margin: 0;
+}
+
+.hero h2{
+    font-weight: normal;
+    font-size: 1.7rem;
+    margin: 0;
+}
+
+
+.filter-nav{
+    display: flex;
+    justify-content: center;
+
+}
+
+.filter-nav a {
+    text-decoration: none;
+    padding: 9px;
+    color: #7c109a;
+    border: 1px solid #9511ba;
+    border-radius: 4px;
+    margin: 4px;
+}
